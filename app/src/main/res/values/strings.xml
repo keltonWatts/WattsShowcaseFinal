@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Watts Showcase</string>
+    <string name="developer_name">Kelton Watts</string>
+    <string name="developer_email">keltonwatts2009@gmail.com</string>
+    <string name="developer_subtitle">Web Dev &amp; Android Developer</string>
+
+    <!-- Navigation Drawer Titles -->
+    <string name="menu_home">Home (About Me)</string>
+    <string name="menu_madlibs">Mad Libs</string>
+    <string name="menu_guess_number">Guess the Number</string>
+    <string name="menu_credits">Credits</string>
+
+    <!-- Home Fragment -->
+    <string name="home_welcome_title">Welcome to Kelton Watts\' Showcase</string>
+    <string name="home_subtitle">Portfolio &amp; Interactive Applications</string>
+    <string name="home_bio_title">About Me</string>
+    <string name="home_bio_body">Hi! I enjoy music and web dev. I like to play my bass and guitar in my free time and hang out with friends, and I also enjoy designing amateur websites.</string>
+    <string name="home_interests_title">Technical Skills &amp; Interests</string>
+    <string name="home_headshot_desc">Kelton Watts Professional Headshot</string>
+    <string name="home_guitar_desc">Music, Guitar &amp; Bass Hobby</string>
+    <string name="home_webdev_desc">Web Design &amp; Development Hobby</string>
+    <string name="home_img_headshot">Headshot</string>
+    <string name="home_img_guitar">Bass &amp; Guitar</string>
+    <string name="home_img_webdev">Web Design</string>
+
+    <string name="skill_web">🌐 HTML / CSS / JavaScript</string>
+    <string name="skill_python">🐍 Python</string>
+    <string name="skill_java">☕ Java</string>
+    <string name="skill_android">📱 Android Development</string>
+    <string name="skill_music">🎸 Music (Bass &amp; Guitar)</string>
+
+    <!-- Mad Libs Fragment -->
+    <string name="madlibs_title">Mad Libs Generator</string>
+    <string name="madlibs_instruction">Fill in the words below to generate your custom story!</string>
+    <string name="hint_noun">Noun (e.g. Bass Guitar, Website)</string>
+    <string name="hint_verb">Verb in Past Tense (e.g. jammed, coded)</string>
+    <string name="hint_adjective">Adjective (e.g. rhythmic, creative)</string>
+    <string name="hint_place">Place (e.g. Studio, Concert Hall)</string>
+    <string name="hint_animal">Animal (e.g. Falcon, Panther)</string>
+    <string name="hint_celebrity">Name / Celebrity (e.g. Jimi Hendrix, Linus)</string>
+    <string name="btn_generate_story">Generate Story</string>
+    <string name="btn_reset">Reset</string>
+
+    <!-- Guess the Number Fragment -->
+    <string name="guess_title">Guess the Number!</string>
+    <string name="guess_instruction">I am thinking of a number between 1 and 100. Can you guess it within 10 strikes?</string>
+    <string name="label_strikes">Strikes Left: %1$d</string>
+    <string name="label_score">Current Score: %1$d</string>
+    <string name="hint_guess">Enter your guess (1 - 100)</string>
+    <string name="btn_submit_guess">Submit Guess</string>
+    <string name="btn_new_game">New Game</string>
+    <string name="feedback_win">You got it!</string>
+    <string name="feedback_game_over">Game Over!</string>
+    <string name="feedback_too_high">Too high!</string>
+    <string name="feedback_too_low">Too low!</string>
+
+    <!-- Credits Activity -->
+    <string name="credits_title">Credits &amp; App Information</string>
+    <string name="credits_app_by">App by Kelton Watts</string>
+    <string name="credits_game_rules_title">How to Play "Guess the Number"</string>
+    <string name="credits_game_rules_body">1. The system generates a secret random number between 1 and 100.\n2. Enter your guess in the input box and tap "Submit Guess".\n3. Feedback will display "Too high!", "Too low!", or "You got it!" after each guess.\n4. You start with 10 strikes (guesses) per round.\n5. When you guess correctly: You receive 50 base points + 5 bonus points for each remaining strike!\n6. If strikes reach 0, Game Over is displayed and the guess button is disabled until a New Game is started.\n7. After a winning guess, a new secret number is automatically generated and strikes reset to 10 for the next round!</string>
+    <string name="credits_attributions_title">Sources &amp; References</string>
+    <string name="credits_attributions_body">• Android Jetpack Navigation Component (Navigation Drawer Architecture)\n• Material Design 3 guidelines &amp; Material Components\n• Android Vector Asset Studio icons &amp; Custom Visual Banners\n• Google Fonts (Poppins font family)</string>
+</resources>

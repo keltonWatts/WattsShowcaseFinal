@@ -35,7 +35,7 @@ public class MainActivity extends AppCompatActivity {
             NavController navController = navHostFragment.getNavController();
 
             mAppBarConfiguration = new AppBarConfiguration.Builder(
-                    R.id.nav_home, R.id.nav_madlibs, R.id.nav_guess_number)
+                    R.id.nav_home, R.id.nav_madlibs, R.id.nav_scifi, R.id.nav_guess_number)
                     .setOpenableLayout(binding.drawerLayout)
                     .build();
 
@@ -53,7 +53,7 @@ public class MainActivity extends AppCompatActivity {
     // !!!! CREDITS MENU CLICK !!!!
     @Override
     public boolean onOptionsItemSelected(@NonNull MenuItem item) {
-        // opens up the credits page when u click credits in 3 dot menu yo
+        // opens up the credits page when u click credits in 3 dot menu
         if (item.getItemId() == R.id.action_credits) {
             Intent intent = new Intent(this, CreditsActivity.class);
             startActivity(intent);

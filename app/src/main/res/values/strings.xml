@@ -7,6 +7,7 @@
     <!-- Navigation Drawer Titles -->
     <string name="menu_home">Home (About Me)</string>
     <string name="menu_madlibs">Mad Libs</string>
+    <string name="menu_scifi">Sci-Fi Name Generator</string>
     <string name="menu_guess_number">Guess the Number</string>
     <string name="menu_credits">Credits</string>
 
@@ -40,6 +41,17 @@
     <string name="hint_celebrity">Name / Celebrity (e.g. Jimi Hendrix, Linus)</string>
     <string name="btn_generate_story">Generate Story</string>
     <string name="btn_reset">Reset</string>
+
+    <!-- Sci-Fi Name Fragment -->
+    <string name="scifi_title">Sci-Fi Name Generator</string>
+    <string name="scifi_instruction">Enter your details below to generate your futuristic Sci-Fi name &amp; home planet!</string>
+    <string name="hint_first_name">First Name</string>
+    <string name="hint_last_name">Last Name</string>
+    <string name="hint_city">City Born In</string>
+    <string name="hint_school">School / College</string>
+    <string name="hint_pet">Pet Name</string>
+    <string name="hint_food">Favorite Food</string>
+    <string name="btn_generate_scifi">Generate Sci-Fi Name</string>
 
     <!-- Guess the Number Fragment -->
     <string name="guess_title">Guess the Number!</string>

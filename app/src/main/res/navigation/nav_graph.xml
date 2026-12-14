@@ -18,6 +18,12 @@
         tools:layout="@layout/fragment_mad_libs" />
 
     <fragment
+        android:id="@+id/nav_scifi"
+        android:name="com.example.wattsshowcasefinal.SciFiNameFragment"
+        android:label="Sci-Fi Name Generator"
+        tools:layout="@layout/fragment_sci_fi_name" />
+
+    <fragment
         android:id="@+id/nav_guess_number"
         android:name="com.example.wattsshowcasefinal.GuessNumberFragment"
         android:label="Guess the Number"

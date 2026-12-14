@@ -30,7 +30,7 @@ public class MadLibsFragment extends Fragment {
 
     // !!!! MAD LIBS STORY GENERATOR !!!!
     private void generateStory() {
-        // grab all the word inputs and mash 'em into a story yo
+        // grab all the word inputs and mash 'em into a story
         String noun = binding.etNoun.getText().toString().trim();
         String verb = binding.etVerb.getText().toString().trim();
         String adjective = binding.etAdjective.getText().toString().trim();
